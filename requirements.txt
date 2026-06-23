@@ -1,0 +1,29 @@
+# Python dependencies for the  federated-learning experiments.
+# Versions are pinned to the environment the experiments were run in
+# (CPU/GPU build of torch is up to you — see notes in README).
+#
+#   pip install -r requirements.txt
+#
+# Note: tenseal ships prebuilt wheels for most platforms; if it fails to
+# install, consult https://github.com/OpenMined/TenSEAL for build steps.
+
+# --- Deep learning ---
+torch==1.13.1
+torchvision==0.14.1
+numpy==1.23.5
+scipy==1.10.1
+scikit-learn==1.3.2
+
+# --- Homomorphic encryption (CKKS) ---
+tenseal==0.3.15
+
+# --- Blockchain / Ethereum---
+web3==7.8.0
+eth-account==0.13.5
+hdwallet==2.2.1
+
+# --- Peer-to-peer gradient delivery & utilities ---
+Flask==3.0.3
+requests==2.27.1
+openpyxl==3.1.5
+filelock==3.16.1

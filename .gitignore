@@ -1,0 +1,34 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# --- Experiment artifacts (regenerated on every run) ---
+*.pth                      # saved global models (global_model*.pth)
+*.xlsx                     # per-round accuracy workbooks
+*.xlsx.lock                # FileLock sidecar files
+*.lock
+*.csv                      # tau / score logs
+data/                      # torchvision datasets (download=True repopulates)
+new_data/                  # generated result/log directory
+
+# --- Local / secret config (do NOT commit) ---
+# Ganache mnemonics, deployed contract addresses and ABI paths are
+# machine-specific. Keep any real values out of version control.
+*.abi
+.env
+secrets.*
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
